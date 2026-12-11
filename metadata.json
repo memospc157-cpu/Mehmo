@@ -1,0 +1,6 @@
+{
+  "name": "mehmos business store",
+  "description": "mehmos business store — coming soon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
